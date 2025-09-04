@@ -9,7 +9,7 @@
 
 
 # Nguyễn Đình Danh (Henry) - Developer & Educator
-<p style="text-align: center">
+<p  align="center">
 <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnV4eHFhamU3YzV0aW4yNTM1czJ6YW5lZDRxbHpiMmNiZDhneGg2YSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/Oj25fisQ3zhukVWY96/giphy.gif" width="140"  >
 </p>
 
